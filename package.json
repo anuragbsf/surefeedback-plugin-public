@@ -4,8 +4,8 @@
   "description": "SureFeedback client plugin for collecting and managing user feedback",
   "main": "index.js",
   "scripts": {
-    "dev": "vite build --watch",
-    "build": "vite build",
+    "dev": "node init && vite build --watch",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "type-check": "tsc --noEmit",
     "release": "echo 'Release script not configured'"
